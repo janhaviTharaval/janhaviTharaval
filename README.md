@@ -1,5 +1,5 @@
 # 💫 About Me:
-<br>I enjoy exploring new technologies, experimenting with ideas, and turning what I learn into projects.
+I enjoy exploring new technologies, experimenting with ideas, and turning what I learn into projects.
 
 Always curious, always learning, always building! 🚀
 
