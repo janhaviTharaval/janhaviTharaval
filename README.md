@@ -1,5 +1,7 @@
 # 💫 About Me:
-<br>Hi! I’m Janhavi Tharaval, an MSc Data Science & AI student passionate about Artificial Intelligence and exploring how intelligent systems can solve real-world problems.<br><br>* 🎓 Pursuing MSc in Data Science & Artificial Intelligence.<br>* 🤖 Interested in Artificial Intelligence, Machine Learning, and AI-powered applications.<br>* 💻 Exploring Python, SQL, JavaScript, and web technologies.<br>* 🛠️ Building projects while learning and experimenting with new technologies.<br>* 📊 Interested in combining AI, data, and software development to create practical solutions.<br><br>Always curious, always learning, and always building! 🚀
+<br>I enjoy exploring new technologies, experimenting with ideas, and turning what I learn into projects.
+
+Always curious, always learning, always building! 🚀
 
 
 ## 🌐 Socials:
